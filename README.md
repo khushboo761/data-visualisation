@@ -1,1 +1,1 @@
-Amazon sales data analysis
+Amazon Sales Dashboard
